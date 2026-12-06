@@ -44,6 +44,8 @@ at those times, I would put
 
 <div align="center">
 <details>
+⠀
+
 
 <summary>⠀My fam & oomfies ! </summary>
 
@@ -55,6 +57,7 @@ at those times, I would put
 
 </details>
 </div>
+⠀⠀
 
 
 ![image](https://github.com/cozywarmth/Cozywarmth/blob/a9e621eba71a2964b29eb7d547dfeffa3efa6d73/Tak%20berjudul153_20260825070931.png)
