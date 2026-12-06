@@ -45,7 +45,7 @@ at those times, I would put
 <div align="center">
 <details>
 
-<summary>My fam & servants 😈</summary>
+<summary>⠀My fam & oomfies ! </summary>
 
 ### Make me tons of fries !!
 <a href="https://github.com/yuumnn">Bensin</a>
@@ -65,7 +65,7 @@ at those times, I would put
 <div align="center">
 <details>
 
-<summary>Awards!</summary>
+<summary>⠀Awards !</summary>
 
 ⸝⸝⸝ <a href="https://github.com/Ponytowns-rewards">Ponytowns-rewards</a> , <a href="https://github.com/title-town">title-town</a> , <a href="https://github.com/pt-hall-of-media">pt-hall-of-media</a> , <a href="https://github.com/pt-walk-of-fame">pt-walk-of-fame</a> , <a href="https://github.com/pt-everypony">pt-everypony</a> ⸝⸝⸝
 
