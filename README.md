@@ -49,7 +49,6 @@ at those times, I would put
 
 <summary>⠀My fam & oomfies ! </summary>
 
-### Make me tons of fries !!
 <a href="https://github.com/yuumnn">Bensin</a>
 , kazoo (lilvro) , Svar (Dada) , Ryusuke (Grandmama) , <a href="https://github.com/xooshi">Xylie</a>
 , <a href="https://github.com/onemorewish">Lana</a> , 
