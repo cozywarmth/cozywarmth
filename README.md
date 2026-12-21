@@ -6,7 +6,7 @@
 kev⠀/⠀kevin ⠀or⠀ osamu
 
 02 june⠀🎂 ,⠀6teen  ,
-him/them , meowmeowme
+him/any , meowmeowme
 
 i can sometimes be chill,
 but sometimes can be fun
