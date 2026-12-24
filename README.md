@@ -27,6 +27,9 @@ I'm probably sleeping ; I
 often fall asleep with my
 PonyTown open , ok..
 
+I'm Osamu , Aventurine and ivan fictkin!
+I'm okay with doubles if you're wondering!
+
 
 PS.im emotionally detaching
 sometimes to cope !! 
