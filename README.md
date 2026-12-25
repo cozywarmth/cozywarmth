@@ -30,8 +30,6 @@ PonyTown open , ok..
 I'm Osamu , Aventurine and ivan fictkin!
 I'm okay with doubles if you're wondering!
 
-I'm easily triggered , so I might leave or go poof without an explanation or just blend in the corner. I do say I have quite the attachment issues , I get attached + obsessed easily so iwec pls ! (more on carrd section '!!!!')
-
 PS.im emotionally detaching
 sometimes to cope !! 
 at those times, I would put
