@@ -27,7 +27,7 @@ at those times, I would put
 "dniud" / "dni" on my name!
 
 </details>
-
+⠀
 
 <details>
 <summary>⠀Other(s) ! </summary>
@@ -44,6 +44,9 @@ if I'm not resp/replying,
 I'm probably sleeping ; I
 often fall asleep with my
 PonyTown open , ok..
+
+Please tell me everytime I did something or anything wrong that upsets people , I'll try my best to fix it !
+
 
 </details>
 
