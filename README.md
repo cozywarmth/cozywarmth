@@ -3,10 +3,12 @@
 ![image](https://github.com/cozywarmth/Cozywarmth/blob/0c71ba40455213f7258b297ccfc275412ed9e60b/Tak%20berjudul152_20260825064433.png)
 
 <div align="center">⠀
-kev⠀/⠀kevin ⠀or⠀ osamu
+<details>
 
-02 june⠀🎂 ,⠀6teen  ,
-him/any , meowmeowme
+<summary>⠀About me ! </summary>
+⠀
+            
+kev⠀/⠀kevin ⠀or⠀ osamu ,⠀02 june⠀🎂 ,⠀minor  ,⠀him/any !
 
 i can sometimes be chill,
 but sometimes can be fun
@@ -14,8 +16,24 @@ and reckless; depending
 on mood/ how people acts 
 around me.
 
+I'm Osamu (BSD) , Aventurine (HSR) and ivan (ALNST) fictkin!
+I'm okay with doubles if you're wondering!
 
-I use "offchat" on name
+Believe me when I say I'm bad at keeping up with my friends, I might be talking with you today and the next day not.
+
+PS.im emotionally detaching
+sometimes to cope !! 
+at those times, I would put
+"dniud" / "dni" on my name!
+
+</details>
+
+
+<details>
+<summary>⠀Other(s) ! </summary>
+⠀
+            
+I use "offchat" or "non-verbal(nv)" on name
 because I'm more comfy w
 party or wisp chat at the
 moment or just don't want
@@ -27,13 +45,8 @@ I'm probably sleeping ; I
 often fall asleep with my
 PonyTown open , ok..
 
-I'm Osamu (BSD) , Aventurine (HSR) and ivan (ALNST) fictkin!
-I'm okay with doubles if you're wondering!
+</details>
 
-PS.im emotionally detaching
-sometimes to cope !! 
-at those times, I would put
-"dniud" / "dni" on my name!
 </div>           ⠀
 <div align="center">
             
