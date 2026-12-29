@@ -47,7 +47,7 @@ PonyTown open , ok..
 
 Please tell me everytime I did something or anything wrong that upsets people , I'll try my best to fix it !
 
-Be anyone to my Osamu and you'll be my hyper fixation 🩷
+Be anyone to my fictkin and you'll be my hyper fixation 🩷
 
 
 </details>
