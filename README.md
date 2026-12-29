@@ -16,8 +16,7 @@ and reckless; depending
 on mood/ how people acts 
 around me.
 
-I'm Osamu (BSD) , Aventurine (HSR) and ivan (ALNST) hvyfictkin!
-I'm okay with doubles if you're wondering (iwc on Osamu doubles)
+I'm Osamu (BSD) , Aventurine (HSR) and ivan (ALNST) hvyfictkin! Doubles iwvec!!
 
 Believe me when I say I'm bad at keeping up with my friends, I might be talking with you today and the next day not.
 
