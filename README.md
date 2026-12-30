@@ -23,7 +23,7 @@ Believe me when I say I'm bad at keeping up with my friends, I might be talking 
 PS.im emotionally detaching
 sometimes to cope !! 
 at those times, I would put
-"dniud" / "dni" on my name!
+"dniuid" / "dni" on my name!
 
 </details>
 ⠀
